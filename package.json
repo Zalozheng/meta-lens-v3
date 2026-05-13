@@ -1,0 +1,34 @@
+{
+  "name": "meta-lens-v3",
+  "private": true,
+  "version": "7.0.0",
+  "type": "module",
+  "description": "Meta-Lens v3: Obsidian-style node notes side panel for Edge/Chrome with multi-provider LLM",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "zip": "cd dist && zip -r ../meta-lens-v3.zip . && cd .."
+  },
+  "dependencies": {
+    "@xyflow/react": "^12.3.5",
+    "dagre": "^0.8.5",
+    "jszip": "^3.10.1",
+    "marked": "^14.1.3",
+    "nanoid": "^5.0.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.28",
+    "@types/chrome": "^0.0.287",
+    "@types/dagre": "^0.7.52",
+    "@types/node": "^25.7.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11"
+  }
+}
